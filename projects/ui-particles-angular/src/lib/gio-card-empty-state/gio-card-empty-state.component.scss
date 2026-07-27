@@ -20,12 +20,18 @@
 .gio-empty-state {
   &__content {
     display: flex;
-    flex-direction: column;
+    flex-direction: row;
     align-items: center;
+    justify-content: center;
+
+    &__text {
+      display: flex;
+      flex-direction: column;
+    }
 
     &__subtitle {
       color: mat.m2-get-color-from-palette(gio.$mat-space-palette, 'lighter40');
-      text-align: center;
+      text-align: left;
     }
 
     &__icon {
@@ -33,7 +39,7 @@
       height: 60px;
       padding: inherit;
       border-radius: 30px;
-      margin-bottom: 10px;
+      margin-right: 16px;
       background-color: mat.m2-get-color-from-palette(gio.$mat-primary-palette, 'lighter');
       color: mat.m2-get-color-from-palette(gio.$mat-primary-palette, 'darker20');
     }

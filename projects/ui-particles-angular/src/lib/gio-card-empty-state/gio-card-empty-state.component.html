@@ -20,11 +20,13 @@
     @if (icon) {
       <mat-icon class="gio-empty-state__content__icon" [svgIcon]="'gio:' + icon"></mat-icon>
     }
-    @if (title) {
-      <div class="mat-h3">{{ title }}</div>
-    }
-    @if (subtitle) {
-      <span class="gio-empty-state__content__subtitle">{{ subtitle }}</span>
-    }
+    <div class="gio-empty-state__content__text">
+      @if (title) {
+        <div class="mat-h3">{{ title }}</div>
+      }
+      @if (subtitle) {
+        <span class="gio-empty-state__content__subtitle">{{ subtitle }}</span>
+      }
+    </div>
   </mat-card-content>
 </mat-card>
