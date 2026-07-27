@@ -64,3 +64,7 @@ Thumbs.db
 
 # Storybook
 storybook-static
+
+# Argos
+screenshots
+/argos/test-results

@@ -1,0 +1,12 @@
+{
+  "name": "gravitee-ui-particles-argos",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Argos visual testing dependencies, kept out of the Angular workspace",
+  "license": "Apache-2.0",
+  "type": "module",
+  "dependencies": {
+    "@argos-ci/playwright": "7.4.0",
+    "@playwright/test": "1.62.0"
+  }
+}
